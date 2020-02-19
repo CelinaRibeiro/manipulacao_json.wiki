@@ -1,7 +1,7 @@
 # Este projeto visa a manipulação de Json
 
-//Foi identificado no link abaixo o código para a cidade Palmas-TO# 
-$json = file_get_contents("https://api.hgbrasil.com/weather?woeid=457721/");
+//Foi identificado no link abaixo o código para a cidade Palmas-TO
+### $json = file_get_contents("https://api.hgbrasil.com/weather?woeid=457721/");
 
 //decodificou-se
 $json = json_decode($json);
